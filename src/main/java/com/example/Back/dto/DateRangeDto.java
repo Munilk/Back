@@ -1,4 +1,4 @@
-package com.example.demo.dto;
+package com.example.Back.dto;
 
 public class DateRangeDto {
     private String startDate;
